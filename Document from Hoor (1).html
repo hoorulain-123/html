@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Tech Institute | Future-Ready Learning</title>
+    <style>
+        /* Modern Dark Theme Variables */
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; }
+
+        /* Navigation */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 10%; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--accent-color); letter-spacing: -1px; }
+        .nav-links { display: flex; list-style: none; gap: 2.5rem; }
+        .nav-links a { color: var(--text-main); text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent-color); }
+
+        /* Hero Section */
+        .hero { height: 70vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 10%; }
+        .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; margin-bottom: 1.5rem; }
+        .hero span { color: var(--accent-color); }
+        .hero p { max-width: 600px; color: var(--text-dim); margin-bottom: 2rem; font-size: 1.1rem; }
+        .btn { background: var(--accent-color); color: var(--bg-color); padding: 1rem 2rem; border-radius: 50px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        .btn:hover { opacity: 0.9; transform: scale(1.05); }
+
+        /* Stats Section */
+        .stats { display: flex; justify-content: space-around; padding: 4rem 10%; background: var(--card-bg); margin: 4rem 0; }
+        .stat-item h3 { font-size: 2.5rem; color: var(--accent-color); }
+        .stat-item p { color: var(--text-dim); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
+
+        /* Courses Grid */
+        .courses { padding: 4rem 10%; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .card { background: var(--card-bg); padding: 2rem; border-radius: 16px; border: 1px solid #334155; transition: 0.3s; }
+        .card:hover { border-color: var(--accent-color); transform: translateY(-5px); }
+        .card h4 { margin-bottom: 1rem; font-size: 1.25rem; }
+        .card p { color: var(--text-dim); font-size: 0.95rem; }
+
+        /* Footer */
+        footer { padding: 4rem 10%; border-top: 1px solid #334155; text-align: center; color: var(--text-dim); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">TECHINSTITUTE</div>
+        <ul class="nav-links">
+            <li><a href="#">Programs</a></li>
+            <li><a href="#">Admissions</a></li>
+            <li><a href="#">Research</a></li>
+            <li><a href="#">Campus</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Master the Skills of <span>Tomorrow</span></h1>
+        <p>Join a community of innovators and world-class faculty. Our curriculum is designed for the high-impact careers of 2025 and beyond.</p>
+        <a href="#explore" class="btn">Get Started Now</a>
+    </header>
+
+    <section class="stats">
+        <div class="stat-item"><h3>15k+</h3><p>Students</p></div>
+        <div class="stat-item"><h3>98%</h3><p>Placement</p></div>
+        <div class="stat-item"><h3>200+</h3><p>Global Partners</p></div>
+    </section>
+
+    <section class="courses" id="explore">
+        <h2>Expert-Led Programs</h2>
+        <div class="grid">
+            <div class="card">
+                <h4>AI & Machine Learning</h4>
+                <p>Build the next generation of intelligent systems with hands-on labs and real-world data sets.</p>
+            </div>
+            <div class="card">
+                <h4>Cybersecurity</h4>
+                <p>Learn to protect global infrastructure from advanced threats with our ethical hacking tracks.</p>
+            </div>
+            <div class="card">
+                <h4>Sustainable Energy</h4>
+                <p>Architect a greener future through innovative engineering and renewable technology research.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Modern Tech Institute. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
